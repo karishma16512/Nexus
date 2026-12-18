@@ -1,0 +1,6 @@
+{
+  "name": "OpenPath",
+  "description": "Accessible learning resource discovery and structured learning-path platform built for multilingual, low-bandwidth, and assistive-technology learners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
