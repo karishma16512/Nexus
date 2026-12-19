@@ -33,7 +33,7 @@ build/
 
 # VS Code
 .vscode/
-
+bin/
 # Environment files and secrets
 .env
 .env.*
